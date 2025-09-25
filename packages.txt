@@ -1,0 +1,5 @@
+libpng-dev
+libjpeg-dev
+zlib1g-dev
+portaudio19-dev
+python3-pyaudio

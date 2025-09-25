@@ -1,0 +1,7 @@
+streamlit==1.27.0
+requests==2.31.0
+xmltodict==0.13.0
+groq
+pillow==9.5.0
+SpeechRecognition
+pyaudio
